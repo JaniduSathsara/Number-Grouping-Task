@@ -1,6 +1,7 @@
 import java.util.*;
 
 class Main {
+
     public static int[] extendAR(int[] numbers, int num) {
         int[] tempAr = new int[numbers.length + 1];
         for (int i = 0; i < numbers.length; i++) {
@@ -23,8 +24,19 @@ class Main {
                 break;
             } else if (num <= 0) {
                 System.out.println("Invalid Input enter Correct one....");
-            } else {
-                numbers = extendAR(numbers, num);
+            }else{
+                boolean duplicate = false;
+                for (int i : numbers) {
+                    if (i == num) {
+                        duplicate = true;
+                        break;
+                    }
+                }
+                if (duplicate) {
+                    System.out.println("Duplicate Number!");
+                }else{
+                    numbers = extendAR(numbers, num);
+                }
             }
         }
         System.out.println(Arrays.toString(numbers));
