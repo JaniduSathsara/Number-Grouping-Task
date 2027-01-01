@@ -4,7 +4,7 @@ class Main {
 
     public static void sortAr(int [] numbers){
         for (int i = 0; i < numbers.length; i++) {
-            for (int j = 0; j < numbers.length; j++) {
+            for (int j = i+1; j < numbers.length; j++) {
                 if (numbers[i]>numbers[j]) {
                     int tempNum = numbers[i];
                     numbers[i]=numbers[j];
