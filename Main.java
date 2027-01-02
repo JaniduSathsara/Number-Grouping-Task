@@ -51,9 +51,18 @@ class Main {
             }
         }
         sortAr(numbers);
-        System.out.println("|-----------------------------------------|");
-        System.out.println("\t\t Print Results\t\t");
-        System.out.println("|-----------------------------------------|");
-        System.out.println("|"+Arrays.toString(numbers)+"|");
+        System.out.println("--------------------------------------------------------------------------------");
+        System.out.println("                         Print Sorted Results");
+        System.out.println("--------------------------------------------------------------------------------");
+        for (int digit = 2; digit <= 6; digit++) {
+            System.out.print(digit + " digits - ");
+            for (int num : numbers) {
+                if (String.valueOf(num).length() == digit) {
+                    System.out.print(num + " ");
+                }
+            }
+            System.out.println();
+        }
+        System.out.println("--------------------------------------------------------------------------------");
     }
 }
