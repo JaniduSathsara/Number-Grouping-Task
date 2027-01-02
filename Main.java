@@ -51,6 +51,9 @@ class Main {
             }
         }
         sortAr(numbers);
-        System.out.println(Arrays.toString(numbers));
+        System.out.println("|-----------------------------------------|");
+        System.out.println("\t\t Print Results\t\t");
+        System.out.println("|-----------------------------------------|");
+        System.out.println("|"+Arrays.toString(numbers)+"|");
     }
 }
